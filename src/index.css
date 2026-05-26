@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=ZCOOL+KuaiLe&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --paper: #faf6f0;
+  --ink: #4a3728;
+  --ink-light: #8b7355;
+  --line: #d4c5b2;
+  --accent: #c8796b;
+  --accent2: #7a9a7e;
+  --tag-pink: #f0d3d0;
+  --tag-blue: #d0dce8;
+  --tag-green: #d0e4d0;
+  --tag-yellow: #f0e8c8;
+  --shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+}
+
+body {
+  min-height: 100vh;
+  background: #efe8df;
+  background-image:
+    radial-gradient(ellipse at 20% 20%, #f5efe6 0%, transparent 60%),
+    radial-gradient(ellipse at 80% 80%, #e8ddd0 0%, transparent 60%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Noto Serif SC', serif;
+  padding: 20px;
+}
